@@ -1,0 +1,15 @@
+.venv/
+.venv
+
+__pycache__/
+
+.env
+
+.vscode/
+
+.directory
+
+.ruff_cache/
+
+.coverage
+.pytest_cache/
